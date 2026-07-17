@@ -1,0 +1,266 @@
+{% extends "base.html" %}
+
+{% block title %}
+Products | Rudra Textile By Sonu
+{% endblock %}
+
+{% block content %}
+
+<!-- Page Banner -->
+
+<section class="py-5 bg-dark text-white">
+
+    <div class="container text-center">
+
+        <h1 class="display-4 fw-bold">
+
+            Our Products
+
+        </h1>
+
+        <p class="lead">
+
+            Premium Quality Textile Products
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Products -->
+
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <!-- Product 1 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card product-card h-100">
+
+                    <img src="{{ url_for('static', filename='images/product1.jpg') }}"
+                        class="card-img-top"
+                        alt="Cotton Fabric">
+
+                    <div class="card-body">
+
+                        <h4>
+
+                            Cotton Fabric
+
+                        </h4>
+
+                        <p>
+
+                            Premium quality cotton fabric suitable for garments,
+                            uniforms and industrial use.
+
+                        </p>
+
+                        <button class="btn btn-warning w-100">
+
+                            View Details
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 2 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card product-card h-100">
+
+                    <img src="{{ url_for('static', filename='images/product2.jpg') }}"
+                        class="card-img-top"
+                        alt="Polyester">
+
+                    <div class="card-body">
+
+                        <h4>
+
+                            Polyester Fabric
+
+                        </h4>
+
+                        <p>
+
+                            Durable polyester fabric with modern finishing
+                            and premium quality.
+
+                        </p>
+
+                        <button class="btn btn-warning w-100">
+
+                            View Details
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 3 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card product-card h-100">
+
+                    <img src="{{ url_for('static', filename='images/product3.jpg') }}"
+                        class="card-img-top"
+                        alt="Denim">
+
+                    <div class="card-body">
+
+                        <h4>
+
+                            Denim Fabric
+
+                        </h4>
+
+                        <p>
+
+                            High quality denim fabric available in different
+                            shades and GSM.
+
+                        </p>
+
+                        <button class="btn btn-warning w-100">
+
+                            View Details
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 4 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card product-card h-100">
+
+                    <img src="{{ url_for('static', filename='images/product4.jpg') }}"
+                        class="card-img-top"
+                        alt="Linen">
+
+                    <div class="card-body">
+
+                        <h4>
+
+                            Linen Fabric
+
+                        </h4>
+
+                        <p>
+
+                            Soft premium linen fabric for fashion and lifestyle
+                            clothing.
+
+                        </p>
+
+                        <button class="btn btn-warning w-100">
+
+                            View Details
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 5 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card product-card h-100">
+
+                    <img src="{{ url_for('static', filename='images/product5.jpg') }}"
+                        class="card-img-top"
+                        alt="Uniform">
+
+                    <div class="card-body">
+
+                        <h4>
+
+                            Uniform Fabric
+
+                        </h4>
+
+                        <p>
+
+                            School, Corporate and Industrial Uniform Fabric.
+
+                        </p>
+
+                        <button class="btn btn-warning w-100">
+
+                            View Details
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 6 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card product-card h-100">
+
+                    <img src="{{ url_for('static', filename='images/product6.jpg') }}"
+                        class="card-img-top"
+                        alt="Industrial Textile">
+
+                    <div class="card-body">
+
+                        <h4>
+
+                            Industrial Textile
+
+                        </h4>
+
+                        <p>
+
+                            Heavy-duty textile products for industrial
+                            applications.
+
+                        </p>
+
+                        <button class="btn btn-warning w-100">
+
+                            View Details
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}होम - Rudra Textile{% endblock %}
+
+{% block content %}
+<div class="bg-dark text-white text-center py-5 mb-5" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/static/images/hero-banner.jpg') no-repeat center center/cover; min-height: 450px; display: flex; align-items: center;">
+    <div class="container">
+        <h1 class="display-3 fw-bold animate__animated animate__zoomIn">रुद्र टेक्सटाइल में आपका स्वागत है</h1>
+        <p class="lead my-4 animate__animated animate__fadeInUp animate__delay-1s">बेहतरीन क्वालिटी, शानदार डिज़ाइन्स incentives और भरोसेमंद कपड़ों का एकमात्र स्थान।</p>
+        <div class="animate__animated animate__fadeInUp animate__delay-2s">
+            <a href="{{ url_for('main.products') }}" class="btn btn-primary btn-lg me-3 px-4 shadow">हमारे प्रोडक्ट्स देखें</a>
+            <a href="{{ url_for('main.contact') }}" class="btn btn-outline-light btn-lg px-4">हमसे संपर्क करें</a>
+        </div>
+    </div>
+</div>
+
+<div class="container my-5">
+    <div class="row align-items-center my-5 py-4">
+        <div class="col-md-6">
+            <h2 class="fw-bold text-primary mb-3">सर्वोत्तम कपड़ा, सर्वोत्तम निर्माण</h2>
+            <p class="text-muted lead">हम आधुनिक फैशन की ज़रूरतों और पारंपरिक बुनाई की कला को एक साथ लाकर आपके लिए प्रीमियम क्वालिटी के कपड़े तैयार करते हैं।</p>
+            <p class="text-muted">हमारा हर एक धागा मजबूती और आराम की कहानी बयां करता है। थोक और रिटेल दोनों के लिए हम बाज़ार में सबसे प्रतिस्पर्धी दामों पर सर्वोत्तम उत्पाद प्रदान करते हैं।</p>
+            <a href="{{ url_for('main.about') }}" class="btn btn-secondary mt-2">हमारे बारे में और जानें</a>
+        </div>
+        <div class="col-md-6 text-center mt-4 mt-md-0">
+            <img src="/static/images/home-about.jpg" alt="Rudra Textile Showcase" class="img-fluid rounded shadow" style="max-height: 350px; object-fit: cover;">
+        </div>
+    </div>
+</div>
+{% endblock %}
