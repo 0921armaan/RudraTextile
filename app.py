@@ -1,4 +1,6 @@
-from flask import Flask
+import sys
+import os
+sys.path.insert(0, os.path.abspath(os.path.dirname(__file__)))from flask import Flask
 from extensions import db, login_manager
 from models.user import User  # लॉगिन मैनेजर के लिए आवश्यक है
 
